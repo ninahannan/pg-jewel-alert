@@ -1,13 +1,13 @@
 {
   "last_sent_prices": {
-    "jewel_999_sell": 535,
-    "jewel_999_buy": 486,
-    "jewel_916_sell": 509,
-    "jewel_916_buy": 442,
-    "buyback_999": 476,
-    "buyback_916": 438
+    "jewel_999_sell": 529,
+    "jewel_999_buy": 481,
+    "jewel_916_sell": 503,
+    "jewel_916_buy": 437,
+    "buyback_999": 471,
+    "buyback_916": 433
   },
-  "last_sent_at": "2026-12-18T11:09+08:00",
+  "last_sent_at": "2026-12-18T23:59+08:00",
   "last_daily_date": "2026-12-18",
   "last_daily_prices": {
     "jewel_999_sell": 540,
